@@ -1,6 +1,6 @@
 {
-  "live_postings": 4504,
-  "tech_postings": 1354,
+  "live_postings": 9163,
+  "tech_postings": 2805,
   "roles": [
     "Data Analyst",
     "Data Engineer",
@@ -13,22 +13,22 @@
     "Software Engineer"
   ],
   "role_counts": {
-    "Data Analyst": 37,
-    "Data Engineer": 60,
-    "Data Scientist": 51,
-    "DevOps / SRE": 82,
-    "Machine Learning Engineer": 90,
-    "Product Manager": 153,
-    "QA / Test Engineer": 49,
-    "Security Engineer": 41,
-    "Software Engineer": 791
+    "Data Analyst": 82,
+    "Data Engineer": 143,
+    "Data Scientist": 92,
+    "DevOps / SRE": 188,
+    "Machine Learning Engineer": 183,
+    "Product Manager": 281,
+    "QA / Test Engineer": 100,
+    "Security Engineer": 79,
+    "Software Engineer": 1657
   },
-  "hit_rate_pct": 78.66,
-  "months_collected": 2,
+  "hit_rate_pct": 79.07,
+  "months_collected": 3,
   "sources": {
-    "arbeitnow": 4294,
-    "jobicy": 200,
-    "remotive": 10
+    "arbeitnow": 8774,
+    "jobicy": 369,
+    "remotive": 20
   },
   "min_postings_per_role": 30,
   "confident_threshold": 100
